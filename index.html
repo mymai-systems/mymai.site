@@ -1,14 +1,137 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8">
-  <title>MYMAI</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>MYMAI — My Main AI Assistant</title>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #475569;
+      --accent: #2563eb;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 80px 24px;
+    }
+
+    header {
+      margin-bottom: 64px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      font-weight: 600;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
+    }
+
+    .subtitle {
+      font-size: 1.25rem;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    section {
+      margin-bottom: 48px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 500;
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 1.05rem;
+      color: var(--text-secondary);
+      max-width: 720px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 96px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.95rem;
+      color: var(--text-secondary);
+    }
+
+    @media (max-width: 640px) {
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .container {
+        padding: 56px 20px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>MYMAI</h1>
-  <p>My Main AI Assistant.</p>
-  <p>Plataforma de automação e atendimento via WhatsApp.</p>
-  <p>Contato: <a href="mailto:harley.barroso@gmail.com">harley.barroso@gmail.com</a></p>
-  <p><em>Site em desenvolvimento.</em></p>
-</body>
-</html>
+  <main class="container">
+    <header>
+      <h1>MYMAI</h1>
+      <p class="subtitle">
+        My Main AI Assistant — plataforma moderna de automação e atendimento
+        inteligente via WhatsApp.
+      </p>
+    </header>
+
+    <section>
+      <h2>O que é a MYMAI</h2>
+      <p>
+        A MYMAI é uma plataforma focada em automação conversacional, integração
+        com WhatsApp Business API e inteligência artificial aplicada a
+        atendimento, operações e relacionamento com clientes.
+      </p>
+    </section>
+
+    <section>
+      <h2>Status</h2>
+      <p>
+        Plataforma em desenvolvimento. Novidades em breve.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contato</h2>
+      <p>
+        <a href="mailto:harley.barroso@gmail.com">
+          harley.barroso@gmail.com
+        </a>
+      </p>
+    </section>
+
+    <footer>
+      © 2026 MYMAI. Todos os direitos reservados.
+    </footer>
